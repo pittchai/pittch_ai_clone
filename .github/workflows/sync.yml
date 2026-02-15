@@ -1,0 +1,23 @@
+name: Sync from pitch-pro
+on:
+  workflow_dispatch: # Allows you to run this manually with a button click
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Project
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT_TOKEN }} # You'll need a Personal Access Token
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config pull.rebase false
+      - name: Add pitch-pro remote
+        run: |
+          git remote add pitch-pro https://${{ secrets.PAT_TOKEN }}@github.com/pittchai/ugc-pitch-pro.git || git remote set-url pitch-pro https://${{ secrets.PAT_TOKEN }}@github.com/pittchai/ugc-pitch-pro.git
+      - name: Pull from pitch-pro and Push to origin
+        run: |
+          git pull pitch-pro main --allow-unrelated-histories -X theirs
+          git push origin main

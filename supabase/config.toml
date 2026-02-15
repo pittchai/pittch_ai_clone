@@ -1,0 +1,221 @@
+project_id = "suvocdrkeydwzuzznwlr"
+
+[functions.millie-chat]
+verify_jwt = false
+
+[functions.track-email-open]
+verify_jwt = false
+
+[functions.verify-email-token]
+verify_jwt = false
+
+[functions.track-email-click]
+verify_jwt = false
+
+[functions.calculate-rate]
+verify_jwt = false
+
+[functions.admin-get-users]
+verify_jwt = false
+
+[functions.admin-invite]
+verify_jwt = false
+
+[functions.leadpool-ai]
+verify_jwt = false
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+api_url = "http://localhost"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://localhost:3000"]
+jwt_expiry = 3600
+enable_signup = true
+enable_anonymous_sign_ins = false
+minimum_password_length = 8
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = false
+enable_confirmations = false
+otp_length = 6
+otp_expiry = 600
+
+[auth.email.template.confirmation]
+subject = "Verify your Pittch email"
+content_path = "./templates/confirmation.html"
+
+[functions.generate-pitch]
+verify_jwt = false
+
+[functions.find-leads]
+verify_jwt = false
+
+[functions.generate-email-template]
+verify_jwt = false
+
+[functions.send-pitch-emails]
+verify_jwt = false
+
+[functions.generate-pitch-image]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.check-subscription]
+verify_jwt = false
+
+[functions.customer-portal]
+verify_jwt = false
+
+[functions.process-scheduled-emails]
+verify_jwt = false
+
+[functions.reset-monthly-usage]
+verify_jwt = false
+
+[functions.generate-invoice]
+verify_jwt = false
+
+[functions.regenerate-invoice-email]
+verify_jwt = false
+
+[functions.send-invoice-email]
+verify_jwt = false
+
+[functions.process-invoice-reminders]
+verify_jwt = false
+
+[functions.parse-document]
+verify_jwt = false
+
+[functions.import-leads-csv]
+verify_jwt = false
+
+[functions.gmail-oauth-start]
+verify_jwt = false
+
+[functions.gmail-oauth-callback]
+verify_jwt = false
+
+[functions.purchase-credits]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.send-auth-email]
+verify_jwt = false
+
+[functions.check-auth-rate-limit]
+verify_jwt = false
+
+[functions.generate-sitemap]
+verify_jwt = false
+
+[functions.handle-unsubscribe]
+verify_jwt = false
+
+[functions.publish-scheduled-posts]
+verify_jwt = false
+
+[functions.enrich-brand-logos]
+verify_jwt = false
+
+[functions.enrich-brand-websites]
+verify_jwt = false
+
+[functions.admin-reset-user-preview]
+verify_jwt = false
+
+[functions.admin-reset-user-data]
+verify_jwt = false
+
+[functions.admin-delete-user]
+verify_jwt = false
+
+[functions.end-trial-now]
+verify_jwt = false
+
+[functions.gmail-check-replies]
+verify_jwt = false
+
+[functions.test-gmail-connection]
+verify_jwt = false
+
+[functions.send-thread-reply]
+verify_jwt = false
+
+[functions.generate-reply-draft]
+verify_jwt = false
+
+[functions.sync-to-loops]
+verify_jwt = false
+
+[functions.verify-credit-purchase]
+verify_jwt = false
+
+[functions.manage-admin-roles]
+verify_jwt = false
+
+[functions.gmail-disconnect]
+verify_jwt = false
+
+[functions.claim-pending-subscription]
+verify_jwt = false
+
+[functions.generate-brand-personalization]
+verify_jwt = false
+
+[functions.batch-personalize-brands]
+verify_jwt = false
+
+[functions.enrich-brand]
+verify_jwt = false
+
+[functions.generate-personalized-pitch]
+verify_jwt = false
+
+[functions.batch-enrich-leads]
+verify_jwt = false
+
+[functions.send-direct-pitch]
+verify_jwt = false
+
+[functions.unlock-emails]
+verify_jwt = false
+
+[functions.fulfill-brand-request]
+verify_jwt = false
+
+[functions.create-starter-checkout]
+verify_jwt = false
+
+[functions.persist-utm-data]
+verify_jwt = false
+
+[functions.search-stock-photos]
+verify_jwt = false
+
+[functions.babylove-sync]
+verify_jwt = false
+
+[functions.reset-daily-email-usage]
+verify_jwt = false

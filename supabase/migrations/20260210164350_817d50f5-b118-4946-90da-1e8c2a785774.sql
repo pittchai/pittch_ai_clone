@@ -1,0 +1,1 @@
+ALTER TABLE public.profiles ADD COLUMN signature_email text;

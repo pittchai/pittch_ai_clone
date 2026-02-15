@@ -1,0 +1,99 @@
+# Pittch – Land Paid Brand Deals Faster
+
+> High-quality, evergreen content about AI-powered creator outreach, brand deal negotiation, and campaign management for UGC creators and influencers.
+
+Pittch is an AI-driven platform designed to help UGC creators find brand contacts, pitch efficiently, negotiate better deals, and automate follow-ups to secure paid collaborations. It provides structured tools and verified decision-maker contacts to streamline the creator-brand partnership process, making it easier for creators to grow their income and professionalism.
+
+## Core Content
+
+### Platform Overview and Features
+
+- Pittch uses AI tools such as the AI Pitch Generator, AI Rate Calculator, AI Contract Analyzer, and AI Negotiation Coach to assist creators in landing and closing brand deals.
+
+- The platform offers decision-maker contact information, including verified emails for Partnerships Managers, Influencer Marketing Leads, and Brand Marketing Managers.
+
+- Features include automated outreach, multi-step email sequences, deal tracking, and payment management via integrated invoicing.
+
+### How Pittch Helps Creators
+
+- Automates manual tasks such as outreach, follow-ups, and contract analysis.
+
+- Provides personalized strategies to negotiate better rates.
+
+- Offers performance insights to optimize campaigns and content.
+
+- Enables scalable outreach across multiple niches with AI-optimized categorization.
+
+### Brand and Campaign Management
+
+- Access to a database of over 100K decision-maker emails.
+
+- Tools for creating and sending personalized pitches.
+
+- Campaign tracking for responses, negotiations, and payments.
+
+- Automates follow-up sequences to improve reply rates.
+
+### Negotiation and Rate Optimization
+
+- AI tools help determine fair pricing based on deliverables and industry standards.
+
+- Generated scripts and coaching for better negotiation outcomes.
+
+- Contract analysis to flag risks and usage rights issues.
+
+### Payment and Deal Closure
+
+- Tracking of deals, deliverables, and payments.
+
+- Automated reminders and follow-up to ensure timely payouts.
+
+- Integration with Stripe for secure payments.
+
+## Resources
+
+### Decision-maker Contacts and Outreach
+
+- Verified emails of brand representatives.
+
+- List of brands such as Elizabeth Arden, MAC Cosmetics, Pourri.
+
+- Direct contact details to foster real conversations.
+
+### Automated Email Campaigns
+
+- Preconfigured sequences for outreach and follow-up, such as the Glossier 3-email campaign.
+
+- Email open and reply rate optimization via automation.
+
+### Pricing and Subscription Plans
+
+- Free tier with limited contacts and credits.
+
+- Growth plan ($35/month) and Pro plan ($95/month) with expanded features.
+
+- Credits for contacts and AI tools on a monthly basis.
+
+### FAQs
+
+- Details on how Pittch operates and differentiates from talent agencies.
+
+- Clarifications on negotiations, fees, brand types, automation capabilities, and access.
+
+## Optional
+
+### Blog and Educational Content
+
+- Tips on effective pitching.
+
+- Negotiation strategies for creators.
+
+- Case studies of successful campaigns.
+
+### Additional Tools and Integrations
+
+- Future features or integrations for enhanced automation and analytics.
+
+- Possible educational resources for creator growth.
+
+[Official website](https://pittch.ai) | [Features](https://pittch.ai/how-it-works) | [Pricing](https://pittch.ai/pricing) | [FAQs](https://pittch.ai/faq)
